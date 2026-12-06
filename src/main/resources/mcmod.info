@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "bulkaclient",
+    "name": "bulkaClient",
+    "description": "Client-side click comfort options for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["twich5173-bot"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
